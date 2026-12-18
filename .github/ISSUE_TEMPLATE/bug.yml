@@ -1,16 +1,16 @@
 name: Relatar um problema
-description: Algo não funcionou como deveria no CutLine.
+description: Algo não funcionou como deveria no CutFlow.
 title: "[Problema] "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        Obrigado por ajudar a melhorar o CutLine. Antes de enviar, retire dados pessoais das capturas e nunca publique senhas, chaves ou mídias privadas.
+        Obrigado por ajudar a melhorar o CutFlow. Antes de enviar, retire dados pessoais das capturas e nunca publique senhas, chaves ou mídias privadas.
   - type: input
     id: version
     attributes:
-      label: Versão do CutLine
+      label: Versão do CutFlow
       description: Aparece na barra lateral, ao lado de Atualização.
       placeholder: "0.2.27"
     validations:

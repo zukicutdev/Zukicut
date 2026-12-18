@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src=".github/assets/logo.png" alt="CutLine" width="104">
+<img src=".github/assets/logo.png" alt="CutFlow" width="104">
 
-# CutLine
+# CutFlow
 
 **Editor de vídeo para Windows, em português, com cortes e legendas feitos no seu computador.**
 
@@ -16,16 +16,16 @@
 
 <br>
 
-<img src=".github/assets/editor.jpg" alt="Editor do CutLine com monitor, inspetor e timeline em várias faixas" width="900">
+<img src=".github/assets/editor.jpg" alt="Editor do CutFlow com monitor, inspetor e timeline em várias faixas" width="900">
 
 </div>
 
-## O que o CutLine faz
+## O que o CutFlow faz
 
 | Recurso | O que faz |
 | --- | --- |
 | **Timeline em várias faixas** | Vídeo, imagem, áudio, texto e legenda, com corte (Ctrl+B), aparar por arraste, ímã, bloqueio de faixa e quadros-chave com curvas. |
-| **Cortes com IA** | Cole um link ou carregue um vídeo: o CutLine transcreve, encontra os melhores trechos e exporta cada corte em 9:16, 16:9, 1:1, 4:5 ou no formato original. Não precisa criar projeto. |
+| **Cortes com IA** | Cole um link ou carregue um vídeo: o CutFlow transcreve, encontra os melhores trechos e exporta cada corte em 9:16, 16:9, 1:1, 4:5 ou no formato original. Não precisa criar projeto. |
 | **Legendas automáticas** | Transcrição feita no próprio computador, revisão palavra por palavra, estilos prontos, karaokê e posição livre no monitor. |
 | **Cor e efeitos** | Ajustes de brilho, contraste e saturação, filtros com prévia, transições e estilos salvos em `.zukilook`. |
 | **Exportação fiel** | H.264 e VP9 em três níveis de qualidade, exportação da sequência inteira ou de um trecho marcado com I e O. A prévia e a exportação usam o mesmo motor. |
@@ -33,8 +33,8 @@
 
 <table>
   <tr>
-    <td width="50%"><img src=".github/assets/central.jpg" alt="Central de projetos do CutLine"></td>
-    <td width="50%"><img src=".github/assets/efeitos.jpg" alt="Aba de Efeitos do CutLine"></td>
+    <td width="50%"><img src=".github/assets/central.jpg" alt="Central de projetos do CutFlow"></td>
+    <td width="50%"><img src=".github/assets/efeitos.jpg" alt="Aba de Efeitos do CutFlow"></td>
   </tr>
   <tr>
     <td align="center"><sub>Central de projetos</sub></td>
@@ -52,13 +52,13 @@
 
 ### Atualizações
 
-O CutLine verifica novas versões na barra lateral, em **Atualização**. A atualização baixa o instalador desta página, confere o SHA-256 do pacote antes de instalar e preserva seus projetos e configurações.
+O CutFlow verifica novas versões na barra lateral, em **Atualização**. A atualização baixa o instalador desta página, confere o SHA-256 do pacote antes de instalar e preserva seus projetos e configurações.
 
 ## Privacidade
 
 - Vídeos, áudios, projetos e exportações ficam no seu computador. A edição, a prévia, a transcrição e os cortes rodam localmente por padrão.
 - Projetos salvos manualmente usam o formato aberto `.zukikut`. A recuperação automática e a lista de recentes são protegidas pela conta do Windows (DPAPI).
-- Nenhuma mídia é enviada para servidores do CutLine.
+- Nenhuma mídia é enviada para servidores do CutFlow.
 
 ## Suporte
 
@@ -68,14 +68,14 @@ Para falhas de segurança, siga a [política de segurança](SECURITY.md) e não 
 
 ## Apoie o projeto
 
-O CutLine é um projeto independente. Cada versão tem custos reais de servidores, testes e horas de desenvolvimento. Se puder ajudar, seremos muito gratos:
+O CutFlow é um projeto independente. Cada versão tem custos reais de servidores, testes e horas de desenvolvimento. Se puder ajudar, seremos muito gratos:
 
 [![Doar com PayPal](https://img.shields.io/badge/Doar_com-PayPal-003087?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?business=SEZX3XDLZDNCN&no_recurring=1&item_name=Apoie+o+desenvolvimento+do+Zukikut+e+ajude+a+manter+o+editor+gratuito.&currency_code=BRL)
 
-Compartilhar o CutLine e contar onde encontrou dificuldades também ajuda bastante.
+Compartilhar o CutFlow e contar onde encontrou dificuldades também ajuda bastante.
 
 ## Sobre este repositório
 
-O CutLine é gratuito e de código fechado. Este repositório é o canal oficial de downloads, notas de versão e suporte.
+O CutFlow é gratuito e de código fechado. Este repositório é o canal oficial de downloads, notas de versão e suporte.
 
-<div align="center"><sub>Feito no Brasil · © 2026 CutLine</sub></div>
+<div align="center"><sub>Feito no Brasil · © 2026 CutFlow</sub></div>

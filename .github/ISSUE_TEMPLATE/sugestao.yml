@@ -1,12 +1,12 @@
 name: Sugerir uma melhoria
-description: Uma ideia para deixar o CutLine melhor.
+description: Uma ideia para deixar o CutFlow melhor.
 title: "[Sugestão] "
 labels: ["enhancement"]
 body:
   - type: textarea
     id: idea
     attributes:
-      label: O que você gostaria de fazer no CutLine?
+      label: O que você gostaria de fazer no CutFlow?
       description: Conte o que você tenta fazer hoje e onde o app atrapalha.
     validations:
       required: true

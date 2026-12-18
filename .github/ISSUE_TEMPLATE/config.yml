@@ -5,4 +5,4 @@ contact_links:
     about: Relate vulnerabilidades em privado, sem abrir uma issue pública.
   - name: Baixar a versão mais recente
     url: https://github.com/zukicutdev/Zukicut/releases/latest
-    about: Instalador oficial do CutLine para Windows.
+    about: Instalador oficial do CutFlow para Windows.
