@@ -1,0 +1,47 @@
+name: Relatar um problema
+description: Algo não funcionou como deveria no CutLine.
+title: "[Problema] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudar a melhorar o CutLine. Antes de enviar, retire dados pessoais das capturas e nunca publique senhas, chaves ou mídias privadas.
+  - type: input
+    id: version
+    attributes:
+      label: Versão do CutLine
+      description: Aparece na barra lateral, ao lado de Atualização.
+      placeholder: "0.2.27"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options:
+        - Windows 11
+        - Windows 10
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para reproduzir
+      placeholder: |
+        1. Abri um projeto 9:16
+        2. Cliquei em Exportar
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: O que aconteceu e o que você esperava
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Capturas ou detalhes
+      description: Arraste imagens aqui. Informe formato e duração do vídeo, se o problema for na prévia ou na exportação.
