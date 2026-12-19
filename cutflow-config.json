@@ -1,0 +1,8 @@
+{
+  "supportModal": {
+    "enabled": true,
+    "onOpen": true,
+    "firstMinutes": 30,
+    "repeatHours": 2
+  }
+}
