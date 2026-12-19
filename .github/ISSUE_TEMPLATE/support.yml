@@ -1,0 +1,26 @@
+name: Pedir suporte
+description: Dúvida de uso, ajuda com a instalação ou outro assunto sobre o CutFlow.
+title: "[Suporte] "
+labels: ["suporte"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Descreva o que você precisa. Nunca publique senhas, chaves ou mídias privadas. Se for uma falha de segurança, use o link de relato privado na página anterior.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Onde você usa o CutFlow
+      options:
+        - Aplicativo para Windows
+        - Aplicativo no celular (web)
+        - Studio Labs
+        - Site
+    validations:
+      required: true
+  - type: textarea
+    id: help
+    attributes:
+      label: Como podemos ajudar
+    validations:
+      required: true
